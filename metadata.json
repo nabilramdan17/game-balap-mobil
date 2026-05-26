@@ -1,0 +1,6 @@
+{
+  "name": "Multiplayer Car Racing",
+  "description": "Real-time multiplayer car racing game with realistic top-down physics, drifting mechanics, authentic Web Audio engine synthesizers, and complete vehicle upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
